@@ -1,45 +1,45 @@
-# 🌿 Médecine Traditionnelle - App de Gestion
+# Médecine Traditionnelle - App de Gestion
 
 Application mobile professionnelle pour les praticiens de médecine traditionnelle, développée avec React Native Expo. Gérez vos clients, remèdes, traitements et suivez l'administration des soins avec un système de notifications intelligent.
 
-## ✨ Fonctionnalités principales
+## Fonctionnalités principales
 
-### 👥 Gestion des clients
+### Gestion des clients
 - Fiche complète du client (coordonnées, date de naissance, notes)
 - Historique des traitements
 - Recherche rapide
 - Statistiques par client
 
-### 🧪 Catalogue de produits
+### Catalogue de produits
 - **Ingrédients** : Base de données avec niveaux de risque (1-5)
 - **Produits commerciaux** : Composition détaillée avec ingrédients
 - **Remèdes** : Recettes combinant produits et ingrédients bruts
 - Organisation en trois onglets séparés
 
-### 💊 Gestion des traitements
+### Gestion des traitements
 - Prescription de remèdes aux clients
 - Calendrier de prise avec horaires personnalisés
 - Durée configurable
 - Statut (actif, terminé, annulé)
 
-### 🔔 Notifications intelligentes
+### Notifications intelligentes
 - Rappels automatiques aux horaires de prise
 - Reprogrammation lors de modifications de traitement
 - Gestion persistante avec AsyncStorage
 - Interface de test pour développeurs
 
-### 🌍 Multilingue & Thèmes
+### Multilingue & Thèmes
 - Support Français/Anglais
 - Modes clair, sombre et automatique
 - Persistance des préférences utilisateur
 
-### 🔐 Authentification & Base de données
+### Authentification & Base de données
 - Connexion sécurisée via Supabase
 - Base de données PostgreSQL
 - Row Level Security (RLS)
 - Synchronisation en temps réel
 
-## 📁 Architecture du projet
+## Architecture du projet
 ```
 expo-app-starter/
 ├── App.tsx                          # Point d'entrée principal
@@ -100,7 +100,7 @@ expo-app-starter/
 └── app.json
 ```
 
-## 🗄️ Schéma de base de données
+## Schéma de base de données
 
 ### Tables principales
 
@@ -123,7 +123,7 @@ PRODUCTS + INGREDIENTS → REMEDIES (via remedy_products + remedy_ingredients)
 REMEDIES → TREATMENTS → CLIENTS
 ```
 
-## 🚀 Installation
+## Installation
 
 ### Prérequis
 
@@ -142,7 +142,7 @@ REMEDIES → TREATMENTS → CLIENTS
 ```
 
 2. **Configuration Supabase**
-   
+
    Créer `src/config/supabase.ts` :
 ```typescript
    import 'react-native-url-polyfill/auto';
@@ -167,7 +167,7 @@ REMEDIES → TREATMENTS → CLIENTS
    npx expo start
 ```
 
-## 💡 Guide d'utilisation
+## Guide d'utilisation
 
 ### Créer un remède
 
@@ -191,7 +191,7 @@ REMEDIES → TREATMENTS → CLIENTS
 - Modifications de traitement = reprogrammation automatique
 - Historique consultable dans **Plus → Notifications**
 
-## 🎨 Personnalisation
+## Personnalisation
 
 ### Couleurs du thème
 
@@ -228,7 +228,7 @@ const { t } = useApp();
 {t('nouvelleCle.titre')}
 ```
 
-## 📦 Dépendances principales
+## Dépendances principales
 
 - **React Native 0.81.5** - Framework mobile
 - **Expo SDK 54** - Outils de développement
@@ -238,7 +238,7 @@ const { t } = useApp();
 - **AsyncStorage** - Persistance locale
 - **React Native Picker** - Sélecteurs natifs
 
-## 🔧 Scripts disponibles
+## Scripts disponibles
 ```bash
 npm start          # Démarrer Expo
 npm run android    # Lancer sur Android
@@ -246,7 +246,7 @@ npm run ios        # Lancer sur iOS
 npm run web        # Lancer sur navigateur
 ```
 
-## 🧪 Fonctionnalités de test
+## Fonctionnalités de test
 
 ### NotificationTestScreen
 
@@ -257,7 +257,7 @@ npm run web        # Lancer sur navigateur
 
 Décommenter dans `MoreStackNavigator.tsx` pour activer.
 
-## 📱 Déploiement
+## Déploiement
 
 ### Build de production
 ```bash
@@ -286,7 +286,7 @@ Créer `eas.json` :
 }
 ```
 
-## 🤝 Contribution
+## Contribution
 
 Les améliorations sont les bienvenues. Merci de :
 
@@ -296,21 +296,21 @@ Les améliorations sont les bienvenues. Merci de :
 4. Push (`git push origin feature/amelioration`)
 5. Ouvrir une Pull Request
 
-## 📄 Licence
+## Licence
 
 MIT License - Libre d'utilisation
 
-## 👨‍💻 Auteur
+## Auteur
 
-**Ouettéré Nicolas MILLOGO**  
-📍 Ouagadougou, Burkina Faso  
-📅 2025
+**Ouettéré Nicolas MILLOGO**
+ Ouagadougou, Burkina Faso
+ 2025
 
 ---
 
-Créé avec ❤️ pour faciliter le travail des praticiens de médecine traditionnelle
+Créé avec  pour faciliter le travail des praticiens de médecine traditionnelle
 
-## 🆘 Support
+## Support
 
 Pour toute question ou problème :
 - Ouvrir une issue sur GitHub
